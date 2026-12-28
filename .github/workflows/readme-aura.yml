@@ -3,17 +3,30 @@ name: Generate README
 on:
   push:
     branches: [main]
-    paths: ['readme.source.md', 'fonts/**']
+    paths: ['readme.source.md', 'fonts/**', 'scripts/**', '.github/workflows/readme-aura.yml']
+  schedule:
+    - cron: '30 6 * * *' # redraw the contribution city daily
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency: readme
 
 jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Draw contribution city
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 scripts/city.py "$GITHUB_REPOSITORY_OWNER" profile/city-3d.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/city-3d.svg
+          git diff --cached --quiet || { git commit -m "Update contribution city" && git push; }
       - uses: collectioneur/readme-aura@main
         with:
           fonts_dir: fonts

@@ -168,6 +168,10 @@ MS Computer Science, WPI '26. Based in Jersey City, NJ.
 
 Open a repo: [Argus](https://github.com/sisodiajatin/Argus---Ai-Code-Review-Assistant), [Forgery Lab](https://github.com/sisodiajatin/Forgery-Lab), [SentinelVis](https://github.com/sisodiajatin/Sentinel-DDos-Attack-Map), [Agentic RL](https://github.com/sisodiajatin/Agentic-RL-Training-Infrastructure)
 
+## My last 12 months
+
+<img src="./profile/city-3d.svg" width="800" alt="A 3D city of my GitHub contributions over the last 12 months, one building per day, with commits, pull requests, public repos and best streak. Updated daily.">
+
 ## What I work with
 
 ```aura width=800 height=244
@@ -185,4 +189,4 @@ Open a repo: [Argus](https://github.com/sisodiajatin/Argus---Ai-Code-Review-Assi
 
 ## Say hello
 
-[LinkedIn](https://linkedin.com/in/jatin-sisodia-9b3436197) or [Instagram](https://instagram.com/jatin__sisodia)
+[LinkedIn](https://www.linkedin.com/in/jatin-sisodia/) or [Instagram](https://instagram.com/jatin__sisodia)
